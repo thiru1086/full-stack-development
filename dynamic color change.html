@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Background Website Example</title>
+</head>
+<body>
+
+    <h2>Dynamic Background Color Changer</h2>
+
+    <button onclick="changeColor()">Change Background Color</button>
+
+    <script>
+        function changeColor() {
+            let colors = ["light Blue", "light Green","light Pink", "light Yellow"];
+            let randomIndex = math.floor(math.random() *colors.length);
+            document.body.style.backgroundcolor = colors[randomIndex];
+
+        }
+    </script>
+</body>
+</html>
